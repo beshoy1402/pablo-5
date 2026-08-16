@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pablo Kitchen Dashboard</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/admin.css">
+<style>
+  .kds-topbar{display:flex; justify-content:space-between; align-items:center; padding:18px 24px; background:var(--ink); color:var(--cream);}
+  .kds-topbar .logo{margin:0;}
+  .kds-wrap{padding:22px 24px;}
+</style>
+</head>
+<body>
+
+<div id="authGate">
+  <div class="login-card">
+    <div class="lock">👨‍🍳</div>
+    <h3>Kitchen Dashboard</h3>
+    <p class="sub">Enter the kitchen passcode.</p>
+    <div id="loginError" class="login-error"></div>
+    <form id="loginForm">
+      <div class="field" style="text-align:left;"><label>Passcode</label><input id="loginPassword" type="password" required placeholder="kitchen123"></div>
+      <button class="btn btn-gold" style="width:100%; margin-top:6px;" type="submit">Sign In</button>
+    </form>
+    <p style="font-size:11px; margin-top:14px;"><a href="admin.html" style="color:var(--gold-dim);">Admin</a> &nbsp;·&nbsp; <a href="waiter.html" style="color:var(--gold-dim);">Waiter</a></p>
+  </div>
+</div>
+
+<div id="kdsRoot" class="hidden">
+  <div class="kds-topbar">
+    <div class="logo"><span class="mark">P</span> Pablo <span style="color:var(--gold-bright); font-style:italic;">Kitchen</span></div>
+    <div style="display:flex; align-items:center; gap:14px; font-size:13px;">
+      <span>Active orders: <b id="kdsCount">0</b></span>
+      <span style="opacity:.7;">Kitchen</span>
+      <button class="btn btn-outline btn-sm" onclick="window.kdsSignOut()">Sign Out</button>
+    </div>
+  </div>
+  <div class="kds-wrap">
+    <div id="kdsBoard" class="kds-board"></div>
+  </div>
+</div>
+
+<script type="module" src="js/kitchen.js"></script>
+</body>
+</html>

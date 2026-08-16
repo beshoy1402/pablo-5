@@ -1,0 +1,69 @@
+rules_version = '2';
+
+// =========================================================
+// Pablo Cafe & Restaurant — Firestore Security Rules
+// Project: pablo-eab47
+//
+// Deploy with: firebase deploy --only firestore:rules
+//
+// *** THIS PROJECT DOES NOT USE FIREBASE AUTHENTICATION ***
+// (removed by explicit request). That has a direct, unavoidable
+// consequence for these rules: Firestore rules can only ever key
+// off `request.auth` — "is there a signed-in Firebase Auth user,
+// and who are they." With no Auth, there is no `request.auth`,
+// so there is NO server-side way to tell a customer's browser
+// apart from the restaurant owner's browser, or from someone who
+// just opened dev tools and is calling the Firestore API directly.
+//
+// The admin/kitchen/waiter dashboards DO have a passcode screen
+// (see js/auth.js), but that check only happens in JavaScript
+// running in the visitor's own browser — it is a UI convenience,
+// not a security boundary, and these rules can't enforce it.
+//
+// Practical result: every collection below is open to public
+// read AND write. That is intentional given the "no Auth"
+// requirement, not an oversight. If you want this database
+// actually protected against a malicious actor (vs. just hidden
+// from casual visitors), the realistic fix is re-introducing
+// Firebase Authentication — ask for it and it can be added back
+// on top of this same schema.
+// =========================================================
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Public marketing / menu content — open read & write.
+    match /restaurant_settings/{docId} { allow read, write: if true; }
+    match /categories/{docId}          { allow read, write: if true; }
+    match /menu_items/{docId}          { allow read, write: if true; }
+    match /modifiers/{docId}           { allow read, write: if true; }
+    match /offers/{docId}              { allow read, write: if true; }
+    match /occasions/{docId}           { allow read, write: if true; }
+    match /loyalty_rewards/{docId}     { allow read, write: if true; }
+    match /reviews/{docId}             { allow read, write: if true; }
+    match /tables/{docId}              { allow read, write: if true; }
+    match /landing_page/{docId}        { allow read, write: if true; }
+    match /tutorial_videos/{docId}     { allow read, write: if true; }
+    match /receipt_settings/{docId}    { allow read, write: if true; }
+
+    // Orders — lightweight shape check on create (must start as
+    // status "new"); reads/updates/deletes fully open since there's
+    // no way to distinguish kitchen/waiter staff from anyone else.
+    match /orders/{docId} {
+      allow read: if true;
+      allow create: if request.resource.data.status == 'new';
+      allow update, delete: if true;
+    }
+
+    // Reservations — same pattern: light shape check on create,
+    // everything else open.
+    match /reservations/{docId} {
+      allow read: if true;
+      allow create: if request.resource.data.status == 'pending';
+      allow update, delete: if true;
+    }
+
+    // Customer profile + loyalty points ledger.
+    match /customers/{phone} { allow read, write: if true; }
+    match /loyalty/{phone}   { allow read, write: if true; }
+  }
+}

@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Pablo Cafe &amp; Restaurant — Obour City, Egypt</title>
+<meta name="description" content="Pablo Cafe &amp; Restaurant in Obour City, Egypt. Breakfast, burgers, seafood, pasta, pizza, desserts &amp; more. Order online, book a table, or plan your special occasion.">
+<meta name="keywords" content="Pablo Cafe, Pablo Restaurant, Restaurant in Obour City, Cafe in Obour City, Restaurants in Obour City, Food in Obour City">
+<meta property="og:title" content="Pablo Cafe & Restaurant — Obour City">
+<meta property="og:description" content="Modern Egyptian restaurant & cafe. Order online, book a table, or plan a special occasion.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav id="nav">
+  <div class="navwrap">
+    <a href="#hero" class="logo"><span class="mark">P</span> <span class="dyn-biz-name">Pablo Cafe</span></a>
+    <div class="navlinks">
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#occasions">Occasions</a>
+      <a href="#reserve">Reservations</a>
+      <a href="#location">Location</a>
+    </div>
+    <div class="navcta">
+      <a href="#reserve" class="btn btn-outline btn-sm">Book a Table</a>
+      <button class="btn btn-gold btn-sm" onclick="openCart()">Order Now</button>
+      <button class="hamburger" onclick="toggleMobileMenu(true)" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<div id="mobilemenu">
+  <button class="mm-close" onclick="toggleMobileMenu(false)">&times;</button>
+  <a href="#about" onclick="toggleMobileMenu(false)">About</a>
+  <a href="#menu" onclick="toggleMobileMenu(false)">Menu</a>
+  <a href="#offers" onclick="toggleMobileMenu(false)">Offers</a>
+  <a href="#occasions" onclick="toggleMobileMenu(false)">Occasions</a>
+  <a href="#reserve" onclick="toggleMobileMenu(false)">Reservations</a>
+  <a href="#reviews" onclick="toggleMobileMenu(false)">Reviews</a>
+  <a href="#location" onclick="toggleMobileMenu(false)">Location</a>
+  <div style="margin-top:24px; display:flex; gap:12px; flex-wrap:wrap;">
+    <a href="#reserve" class="btn btn-outline" onclick="toggleMobileMenu(false)">Book a Table</a>
+    <button class="btn btn-gold" onclick="toggleMobileMenu(false); openCart();">Order Now</button>
+  </div>
+</div>
+
+<section id="hero" class="lattice-bg">
+  <div class="container hero-grid">
+    <div class="reveal in">
+      <div class="hero-eyebrow"><span class="dot"></span><span class="eyebrow">Obour City, Egypt</span></div>
+      <h1 class="hero-title">Pablo Cafe <br><em>&amp; Restaurant</em></h1>
+      <p class="hero-sub">A modern table for Obour City — breakfast to late-night cocktails, everyday lunches to candlelit celebrations. Real ingredients, warm hospitality, a room that feels like an occasion.</p>
+      <div class="hero-actions">
+        <button class="btn btn-gold" onclick="openCart()">Order Now</button>
+        <a href="#reserve" class="btn btn-outline">Book a Table</a>
+        <a href="#menu" class="btn btn-outline">View Menu</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>15</b><span>Menu Categories</span></div>
+        <div class="stat"><b>4.8★</b><span>Guest Rating</span></div>
+        <div class="stat"><b>Daily</b><span>8AM – 1AM</span></div>
+      </div>
+    </div>
+    <div class="hero-visual reveal in">
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200&auto=format&fit=crop" alt="Signature dish plated at Pablo Cafe & Restaurant">
+      <div class="hero-frame"></div>
+      <div class="hero-badge"><b>Tonight's Table</b><span>Reserve in under a minute →</span></div>
+    </div>
+  </div>
+  <div class="scroll-hint"><span>Scroll</span><span class="line"></span></div>
+</section>
+
+<section id="about" class="section-pad">
+  <div class="container about-grid">
+    <div class="about-images reveal">
+      <img class="about-img-1" src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=900&auto=format&fit=crop" alt="Pablo Cafe & Restaurant dining room">
+      <img class="about-img-2" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=700&auto=format&fit=crop" alt="Coffee service at Pablo Cafe">
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Our Story</span>
+      <h2>A neighbourhood table, <br>set to a higher standard.</h2>
+      <p style="color:rgba(36,27,18,.68); margin-top:16px; font-size:15.5px; max-width:520px;"><span class="dyn-biz-name">Pablo Cafe &amp; Restaurant</span> opened its doors in Obour City to do one thing well: bring an elevated, genuinely warm dining experience to a neighbourhood that deserves it. From weekday breakfast to weekend celebrations, our kitchen and floor team work from the same idea — thoughtful food, unhurried hospitality, and a room worth dressing up for.</p>
+      <ul class="about-points">
+        <li><span class="ic">✓</span> Breakfast through late-night menu</li>
+        <li><span class="ic">✓</span> Private events &amp; celebrations</li>
+        <li><span class="ic">✓</span> Fresh seafood, pasta &amp; wood-fired pizza</li>
+        <li><span class="ic">✓</span> Specialty coffee &amp; handcrafted cocktails</li>
+      </ul>
+      <div style="margin-top:26px; display:flex; gap:14px; flex-wrap:wrap;">
+        <a href="#menu" class="btn btn-dark">Explore the Menu</a>
+        <a href="#location" class="btn btn-ghost">Find Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="featured" class="section-pad" style="background:var(--cream-2);">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Guest Favourites</span>
+      <h2>Featured on the Pablo table</h2>
+      <p>A short list of what keeps regulars coming back — curated by the owner from the admin dashboard.</p>
+    </div>
+    <div id="featuredGrid" class="card-row reveal"></div>
+  </div>
+</section>
+
+<section id="menu" class="section-pad lattice-bg">
+  <div class="container">
+    <div class="section-head on-dark reveal">
+      <span class="eyebrow">Full Menu</span>
+      <h2>Everything on the Pablo table</h2>
+      <p>Search by name, browse by category, or add straight to your order.</p>
+    </div>
+    <div class="menu-toolbar reveal">
+      <div class="search-box">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f6efe2" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input id="menuSearch" type="text" placeholder="Search dishes, drinks, ingredients…">
+      </div>
+      <div class="order-type-row">
+        <button class="ot-chip active" data-type="delivery" onclick="setOrderType('delivery')">Delivery</button>
+        <button class="ot-chip" data-type="pickup" onclick="setOrderType('pickup')">Pickup</button>
+        <button class="ot-chip" data-type="dine-in" onclick="setOrderType('dine-in')">Dine-in</button>
+      </div>
+    </div>
+    <div id="catRail" class="cat-rail reveal"></div>
+    <div id="menuGrid" class="menu-grid reveal"></div>
+  </div>
+</section>
+
+<section id="offers" class="section-pad">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Right Now</span>
+      <h2>Special offers</h2>
+      <p>Limited-time deals from the Pablo kitchen and bar. Have a code? Apply it in your cart.</p>
+    </div>
+    <div id="offersGrid" class="offer-row reveal"></div>
+  </div>
+</section>
+
+<section id="occasions" class="section-pad" style="background:var(--cream-2);">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Celebrate With Us</span>
+      <h2>Special occasions at Pablo</h2>
+      <p>Tell us the occasion — we'll set the table.</p>
+    </div>
+    <div id="occGrid" class="occ-row reveal"></div>
+  </div>
+</section>
+
+<section id="tutorials" class="section-pad">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">New Here?</span>
+      <h2>How ordering &amp; booking works</h2>
+    </div>
+    <div class="res-grid reveal" style="align-items:stretch;">
+      <div><h4 style="margin-bottom:12px; font-size:16px;">Ordering</h4><div id="orderTutorialSlot"></div></div>
+      <div><h4 style="margin-bottom:12px; font-size:16px;">Reservations</h4><div id="reservationTutorialSlot"></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" class="section-pad">
+  <div class="container">
+    <div class="section-head on-dark reveal">
+      <span class="eyebrow">The Room</span>
+      <h2>Atmosphere &amp; ambience</h2>
+    </div>
+    <div class="gal-grid reveal">
+      <a href="#" onclick="return false;"><img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?q=80&w=1000&auto=format&fit=crop" alt="Pablo Cafe interior"></a>
+      <a href="#" onclick="return false;"><img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=700&auto=format&fit=crop" alt="Pablo Cafe seating"></a>
+      <a href="#" onclick="return false;"><img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?q=80&w=700&auto=format&fit=crop" alt="Pablo Cafe plated dish"></a>
+      <a href="#" onclick="return false;"><img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?q=80&w=700&auto=format&fit=crop" alt="Pablo Cafe dessert"></a>
+      <a href="#" onclick="return false;"><img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=700&auto=format&fit=crop" alt="Pablo Cafe coffee bar"></a>
+      <a href="#" onclick="return false;"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=700&auto=format&fit=crop" alt="Pablo Cafe drinks"></a>
+    </div>
+  </div>
+</section>
+
+<section id="reserve" class="section-pad">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Book a Table</span>
+      <h2>Reserve your visit</h2>
+      <p>Takes less than a minute. We'll confirm by phone or WhatsApp.</p>
+    </div>
+    <div class="res-grid reveal">
+      <div class="res-info">
+        <h3>What to expect</h3>
+        <p>Every reservation is confirmed personally by our team — for large groups or private events, we'll follow up to build the details around you.</p>
+        <ul class="rlist">
+          <li><b>01</b> Fill in your details &amp; preferred time</li>
+          <li><b>02</b> Get an instant confirmation code</li>
+          <li><b>03</b> Our team confirms by phone / WhatsApp</li>
+          <li><b>04</b> Arrive, relax, enjoy — table's ready</li>
+        </ul>
+        <div style="margin-top:24px; padding-top:20px; border-top:1px solid rgba(246,239,226,.12);">
+          <p style="margin-bottom:6px;">Prefer to book by phone?</p>
+          <a href="#" id="phoneLink" class="btn btn-outline btn-sm">Call us</a>
+        </div>
+      </div>
+      <div class="form-card">
+        <form id="reserveForm">
+          <div class="form-grid">
+            <div class="field"><label>Full Name</label><input required name="name" type="text" placeholder="Your name"></div>
+            <div class="field"><label>Phone Number</label><input required name="phone" type="tel" placeholder="01xx xxx xxxx"></div>
+            <div class="field"><label>Date</label><input required name="date" type="date"></div>
+            <div class="field"><label>Time</label><input required name="time" type="time"></div>
+            <div class="field"><label>Guests</label>
+              <select name="guests" required>
+                <option value="">Select</option>
+                <option>1</option><option>2</option><option>3</option><option>4</option>
+                <option>5-6</option><option>7-9</option><option>10+</option>
+              </select>
+            </div>
+            <div class="field"><label>Occasion (optional)</label>
+              <select name="occasion"><option value="">None / regular table</option></select>
+            </div>
+          </div>
+          <div class="field"><label>Special Requests</label><textarea name="notes" rows="3" placeholder="Window seat, allergies, birthday cake, etc."></textarea></div>
+          <button class="btn btn-gold" style="width:100%;" type="submit">Confirm Reservation</button>
+        </form>
+        <div id="reserveConfirm" class="confirm-box">
+          <div class="ic">✓</div>
+          <h3>Reservation received!</h3>
+          <p style="color:rgba(36,27,18,.6); font-size:14px;">Save your confirmation code — our team will reach out to confirm.</p>
+          <div class="confirm-code" id="resCode"></div>
+          <div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:16px;">
+            <button class="btn btn-ghost btn-sm" onclick="resetReserveForm()">Book Another</button>
+            <button class="btn btn-outline btn-sm" style="border-color:rgba(36,27,18,.2); color:var(--ink);" onclick="cancelLastReservation()">Cancel This Reservation</button>
+            <a class="btn btn-gold btn-sm" id="waResBtn" target="_blank">Confirm via WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="section-pad" style="background:var(--cream-2);">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Guest Reviews</span>
+      <h2>What people say about Pablo</h2>
+    </div>
+    <div id="revGrid" class="rev-row reveal">
+      <div class="rev-card"><div class="rev-stars">★★★★★</div><p>"Best breakfast spot in Obour City, hands down."</p><div class="rev-who"><div class="rev-avatar">M</div><div><b>Mariam T.</b><span>Sample review</span></div></div></div>
+      <div class="rev-card"><div class="rev-stars">★★★★★</div><p>"Booked a birthday dinner and the team went above and beyond."</p><div class="rev-who"><div class="rev-avatar">A</div><div><b>Ahmed S.</b><span>Sample review</span></div></div></div>
+      <div class="rev-card"><div class="rev-stars">★★★★☆</div><p>"Great coffee, great pasta, cozy atmosphere."</p><div class="rev-who"><div class="rev-avatar">Y</div><div><b>Yara H.</b><span>Sample review</span></div></div></div>
+    </div>
+    <div style="text-align:center; margin-top:34px;">
+      <a href="#" id="googleReviewBtn" target="_blank" class="btn btn-dark">Leave us a Google Review</a>
+    </div>
+  </div>
+</section>
+
+<section id="location" class="section-pad">
+  <div class="container">
+    <div class="section-head on-dark reveal">
+      <span class="eyebrow">Find Us</span>
+      <h2><span class="dyn-biz-name">Pablo Cafe &amp; Restaurant</span>, Obour City</h2>
+    </div>
+    <div class="loc-grid reveal">
+      <div class="loc-map">
+        <iframe src="https://www.google.com/maps?q=Obour+City,+Qalyubia,+Egypt&output=embed" loading="lazy" title="Map to Pablo Cafe & Restaurant"></iframe>
+      </div>
+      <div class="loc-card">
+        <div class="loc-item"><div class="ic">📍</div><div><h5>Address</h5><p class="dyn-address">Obour City, Qalyubia, Egypt</p></div></div>
+        <div class="loc-item"><div class="ic">📞</div><div><h5>Phone</h5><a class="dyn-phone" href="#"></a></div></div>
+        <div class="loc-item"><div class="ic">💬</div><div><h5>WhatsApp</h5><a class="dyn-whatsapp-link" href="#" target="_blank">Message us on WhatsApp</a></div></div>
+        <div class="loc-item"><div class="ic">✉️</div><div><h5>Email</h5><a id="emailLink" href="#"></a></div></div>
+        <div class="loc-item"><div class="ic">🕐</div><div><h5>Hours</h5><p class="dyn-hours">Daily — 8:00 AM to 1:00 AM</p></div></div>
+        <a class="btn btn-gold btn-sm dyn-maps-link" style="margin-top:16px;" href="#" target="_blank">Get Directions</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <span class="foot-logo dyn-biz-name">Pablo Cafe</span>
+        <p class="foot-desc">A modern Egyptian restaurant &amp; cafe in Obour City — everyday dining and special occasions, done properly.</p>
+        <div class="foot-social">
+          <a href="#" class="dyn-instagram" target="_blank" title="Instagram">IG</a>
+          <a href="#" class="dyn-facebook" target="_blank" title="Facebook">FB</a>
+          <a href="#" class="dyn-whatsapp-link" target="_blank" title="WhatsApp">WA</a>
+        </div>
+      </div>
+      <div><h6>Explore</h6><ul>
+        <li><a href="#about">About</a></li><li><a href="#menu">Menu</a></li>
+        <li><a href="#occasions">Occasions</a></li><li><a href="#reserve">Reservations</a></li>
+      </ul></div>
+      <div><h6>Contact</h6><ul>
+        <li><a class="dyn-phone" href="#"></a></li>
+        <li><a id="emailLink2" href="#"></a></li>
+        <li><a href="#location">Obour City, Egypt</a></li>
+      </ul></div>
+      <div><h6>Restaurant</h6><ul>
+        <li><a href="admin.html" target="_blank">Owner Login</a></li>
+        <li><a href="#" class="dyn-maps-link" target="_blank">Directions</a></li>
+      </ul></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="yr"></span> <span class="dyn-biz-name">Pablo Cafe &amp; Restaurant</span>. All rights reserved.</span>
+      <a href="admin.html" target="_blank">Restaurant Management</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Cart -->
+<div id="cartBackdrop" onclick="closeCart()"></div>
+<div id="cartDrawer">
+  <div class="cart-head">
+    <div class="cart-head-top"><h3 style="font-size:19px;">Your Order</h3><button class="icon-btn" onclick="closeCart()">✕</button></div>
+    <div class="promo-row">
+      <input id="promoCode" type="text" placeholder="Promo code">
+      <button class="btn btn-ghost btn-sm" onclick="applyPromoCode()">Apply</button>
+    </div>
+    <div id="checkoutFields" class="form-grid" style="gap:8px;">
+      <div class="field" style="margin-bottom:0;"><input id="coName" placeholder="Your name" required></div>
+      <div class="field" style="margin-bottom:0;"><input id="coPhone" placeholder="Phone number" required></div>
+      <div class="field" style="margin-bottom:0;"><input id="coEmail" placeholder="Email (optional)"></div>
+      <div class="field" style="margin-bottom:0;"><input id="coAddress" placeholder="Delivery address"></div>
+    </div>
+    <div id="dineTableRow" style="display:none; font-size:12.5px; color:rgba(36,27,18,.6); margin-top:6px;">Table number will be attached from your QR link automatically.</div>
+  </div>
+  <div id="cartItems" class="cart-items"></div>
+  <div class="cart-foot">
+    <div class="cart-sum-row"><span>Subtotal</span><span id="cartSubtotal">EGP 0</span></div>
+    <div class="cart-sum-row" id="cartDiscountRow" style="display:none; color:#2f8f4e;"><span>Discount</span><span id="cartDiscountAmt">-EGP 0</span></div>
+    <div class="cart-sum-row total"><span>Total</span><span id="cartTotal">EGP 0</span></div>
+    <button class="btn btn-gold" id="confirmOrderBtn" style="width:100%; margin-top:12px;" onclick="confirmOrder()">Confirm Order</button>
+    <p style="font-size:11.5px; color:rgba(36,27,18,.5); text-align:center; margin-top:10px;">Your order is saved directly to Pablo Cafe's live order system.</p>
+  </div>
+</div>
+<button class="cart-fab" onclick="openCart()"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#221704" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg><span class="badge" id="cartBadge">0</span></button>
+
+<!-- Item modal -->
+<div class="modal-overlay" id="itemModalOverlay" onclick="if(event.target===this)closeItemModal()">
+  <div class="modal-panel" style="position:relative;">
+    <button class="modal-close" onclick="closeItemModal()">✕</button>
+    <img class="modal-img" id="modalImg" src="" alt="">
+    <div class="modal-body">
+      <div style="display:flex; justify-content:space-between; gap:10px; align-items:flex-start;">
+        <h3 id="modalName" style="font-size:22px;"></h3>
+        <span id="modalPrice" style="font-family:'Space Grotesk'; font-weight:700; color:var(--gold-dim); font-size:18px; white-space:nowrap;"></span>
+      </div>
+      <p id="modalDesc" style="color:rgba(36,27,18,.62); font-size:14.5px; margin-top:8px;"></p>
+      <div id="modalOptions"></div>
+      <div class="field"><label>Note (optional)</label><textarea id="itemNotes" rows="2" placeholder="No onions, extra spicy, etc."></textarea></div>
+      <div class="qty-row">
+        <button class="qty-btn" onclick="changeModalQty(-1)">−</button>
+        <span class="qty-val" id="modalQty">1</span>
+        <button class="qty-btn" onclick="changeModalQty(1)">+</button>
+        <span style="font-size:12.5px; color:rgba(36,27,18,.5); margin-left:auto;">Quantity</span>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-gold" onclick="addModalToCart()" id="modalAddBtn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Order confirmation -->
+<div class="modal-overlay" id="orderConfirmOverlay" onclick="if(event.target===this)closeOrderConfirm()">
+  <div class="modal-panel" style="position:relative;">
+    <button class="modal-close" onclick="closeOrderConfirm()">✕</button>
+    <div class="modal-body" style="padding-top:40px;">
+      <div style="text-align:center; margin-bottom:16px;">
+        <div class="confirm-box show" style="padding:0;">
+          <div class="ic">✓</div>
+          <h3>Order <span id="ocNumber"></span> placed!</h3>
+          <p style="color:rgba(36,27,18,.6); font-size:14px;">Status: <span id="ocStatus" class="pill new">New</span></p>
+        </div>
+      </div>
+      <div id="printArea" class="receipt-preview" id="ocReceipt"></div>
+      <div id="ocReviewPrompt" style="display:none; text-align:center; margin-top:18px; padding-top:18px; border-top:1px solid rgba(36,27,18,.1);">
+        <p style="font-size:14px; margin-bottom:10px;">Enjoyed your experience?</p>
+        <a id="ocReviewLink" href="#" target="_blank" class="btn btn-dark btn-sm">Leave us a Google Review</a>
+      </div>
+      <div style="display:flex; gap:10px; justify-content:center; margin-top:18px; flex-wrap:wrap;">
+        <button class="btn btn-ghost btn-sm" onclick="printReceipt()">Print Receipt</button>
+        <button class="btn btn-gold btn-sm" onclick="closeOrderConfirm()">Done</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="toast"></div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

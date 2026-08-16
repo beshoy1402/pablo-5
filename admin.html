@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pablo Admin Dashboard</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+<div id="authGate">
+  <div class="login-card">
+    <div class="lock">🔒</div>
+    <h3>Pablo Admin Dashboard</h3>
+    <p class="sub">Enter the admin passcode to manage the restaurant.</p>
+    <div id="loginError" class="login-error"></div>
+    <form id="loginForm">
+      <div class="field" style="text-align:left;"><label>Passcode</label><input id="loginPassword" type="password" required placeholder="admin123"></div>
+      <button class="btn btn-gold" style="width:100%; margin-top:6px;" type="submit">Sign In</button>
+    </form>
+    <p style="font-size:11px; color:rgba(36,27,18,.45); margin-top:16px;">Default passcode is <code>admin123</code> — change it from Settings → Access Codes once you're in. This is a UI-level gate, not Firebase Authentication — see the setup guide for what that means.</p>
+    <p style="font-size:11px; margin-top:10px;"><a href="index.html" style="color:var(--gold-dim);">← Back to website</a> &nbsp;·&nbsp; <a href="kitchen.html" style="color:var(--gold-dim);">Kitchen</a> &nbsp;·&nbsp; <a href="waiter.html" style="color:var(--gold-dim);">Waiter</a></p>
+  </div>
+</div>
+
+<div id="dashboardRoot" class="hidden">
+  <div class="admin-shell">
+    <aside class="admin-side">
+      <div class="logo"><span class="mark">P</span> Pablo <span style="color:var(--gold-bright); font-style:italic; margin-left:4px;">Admin</span></div>
+      <div class="who">Pablo Cafe &amp; Restaurant</div>
+      <ul class="admin-nav">
+        <li><button data-panel="dash" class="active" onclick="setAdminPanel('dash')">📊 Dashboard</button></li>
+        <li><button data-panel="menu" onclick="setAdminPanel('menu')">🍽️ Menu Items</button></li>
+        <li><button data-panel="categories" onclick="setAdminPanel('categories')">🗂️ Categories</button></li>
+        <li><button data-panel="modifiers" onclick="setAdminPanel('modifiers')">🧩 Modifiers</button></li>
+        <li><button data-panel="orders" onclick="setAdminPanel('orders')">🧾 Orders</button></li>
+        <li><button data-panel="reservations" onclick="setAdminPanel('reservations')">📅 Reservations</button></li>
+        <li><button data-panel="offers" onclick="setAdminPanel('offers')">🏷️ Offers</button></li>
+        <li><button data-panel="occasions" onclick="setAdminPanel('occasions')">🎉 Special Occasions</button></li>
+        <li><button data-panel="loyalty" onclick="setAdminPanel('loyalty')">⭐ Loyalty &amp; Rewards</button></li>
+        <li><button data-panel="reviews" onclick="setAdminPanel('reviews')">💬 Reviews</button></li>
+        <li><button data-panel="tables" onclick="setAdminPanel('tables')">🪑 Tables</button></li>
+        <li><button data-panel="receipt" onclick="setAdminPanel('receipt')">🧾 Receipt Designer</button></li>
+        <li><button data-panel="landing" onclick="setAdminPanel('landing')">🖼️ Landing Page</button></li>
+        <li><button data-panel="tutorials" onclick="setAdminPanel('tutorials')">🎬 Tutorial Videos</button></li>
+        <li><button data-panel="settings" onclick="setAdminPanel('settings')">⚙️ Restaurant Settings</button></li>
+        <li><button data-panel="users" onclick="setAdminPanel('users')">🔑 Access Codes</button></li>
+        <li style="margin-top:16px; border-top:1px solid rgba(246,239,226,.12); padding-top:14px;">
+          <button onclick="window.open('kitchen.html','_blank')">👨‍🍳 Kitchen Dashboard</button>
+          <button onclick="window.open('waiter.html','_blank')">🧑‍💼 Waiter Dashboard</button>
+          <button onclick="window.open('index.html','_blank')">↩ View Website</button>
+          <button onclick="window.adminSignOut()">⏻ Sign Out</button>
+        </li>
+      </ul>
+    </aside>
+    <main class="admin-main">
+      <div class="admin-topbar"><h2 id="adminPanelTitle">Dashboard</h2><span class="eyebrow">Pablo Cafe &amp; Restaurant</span></div>
+      <div id="panel-dash" class="admin-panel active"></div>
+      <div id="panel-menu" class="admin-panel"></div>
+      <div id="panel-categories" class="admin-panel"></div>
+      <div id="panel-modifiers" class="admin-panel"></div>
+      <div id="panel-orders" class="admin-panel"></div>
+      <div id="panel-reservations" class="admin-panel"></div>
+      <div id="panel-offers" class="admin-panel"></div>
+      <div id="panel-occasions" class="admin-panel"></div>
+      <div id="panel-loyalty" class="admin-panel"></div>
+      <div id="panel-reviews" class="admin-panel"></div>
+      <div id="panel-tables" class="admin-panel"></div>
+      <div id="panel-receipt" class="admin-panel"></div>
+      <div id="panel-landing" class="admin-panel"></div>
+      <div id="panel-tutorials" class="admin-panel"></div>
+      <div id="panel-settings" class="admin-panel"></div>
+      <div id="panel-users" class="admin-panel"></div>
+    </main>
+  </div>
+</div>
+
+<div id="toast"></div>
+
+<script type="module" src="js/admin.js"></script>
+</body>
+</html>
